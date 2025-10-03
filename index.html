@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator🧮</title>
+    <link href="./src/style.css" rel="stylesheet" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div
+      class="calculator max-w-sm mx-auto mt-10 p-4 bg-gray-200 dark:bg-gray-800 rounded-xl shadow-2xl"
+    >
+      <div
+        id="display-container"
+        class="bg-gray-700 dark:bg-gray-900 text-white p-4 mb-4 rounded-lg text-right overflow-hidden"
+      >
+        <div id="previous-operation" class="text-gray-400 text-sm h-5"></div>
+        <div id="current-operand" class="text-4xl font-bold h-10">0</div>
+      </div>
+
+      <div class="grid grid-cols-4 gap-3">
+        <button data-all-clear id="clear-btn" class="col-span-2 btn-op">
+          AC
+        </button>
+        <button data-delete id="delete-btn" class="btn-op">DEL</button>
+        <button data-operation value="/" class="btn-op">÷</button>
+
+        <button data-number value="7" class="btn-num">7</button>
+        <button data-number value="8" class="btn-num">8</button>
+        <button data-number value="9" class="btn-num">9</button>
+        <button data-operation value="*" class="btn-op">×</button>
+
+        <button data-number value="4" class="btn-num">4</button>
+        <button data-number value="5" class="btn-num">5</button>
+        <button data-number value="6" class="btn-num">6</button>
+        <button data-operation value="-" class="btn-op">-</button>
+
+        <button data-number value="1" class="btn-num">1</button>
+        <button data-number value="2" class="btn-num">2</button>
+        <button data-number value="3" class="btn-num">3</button>
+        <button data-operation value="+" class="btn-op">+</button>
+
+        <button data-number value="0" class="col-span-2 btn-num">0</button>
+        <button data-number value="." class="btn-num">.</button>
+        <button data-equals id="equals-btn" class="btn-equals">=</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
